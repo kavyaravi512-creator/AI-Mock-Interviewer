@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f7fc;
+}
+
+.container {
+  width: 80%;
+  max-width: 900px;
+  margin: 30px auto;
+}
+
+.page {
+  display: none;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.active {
+  display: block;
+}
+
+h1 {
+  text-align: center;
+  color: #0d6efd;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #0d6efd;
+  margin-bottom: 20px;
+}
+
+h3 {
+  margin-top: 15px;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  background: #0d6efd;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #084298;
+}
+
+.btn-group {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.score-card {
+  background: #eef4ff;
+  padding: 15px;
+  margin-top: 15px;
+  border-left: 5px solid #0d6efd;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+#welcomeName,
+#interviewTitle,
+#finalName {
+  color: #198754;
+  margin-bottom: 20px;
+}
+
+#analysis {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+ul {
+  margin-left: 25px;
+  margin-top: 10px;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+#timer {
+  color: red;
+  text-align: right;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    width: 95%;
+  }
+
+  .btn-group {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  button {
+    width: 100%;
+  }
+}
